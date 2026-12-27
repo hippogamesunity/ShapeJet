@@ -16,9 +16,9 @@ Get ShapeJet from the official store for your device:
 | --- | --- |
 | iPhone & iPad | [Download on the App Store](https://apps.apple.com/app/id6852762297) |
 | Android | [Get it on Google Play](https://play.google.com/store/apps/details?id=com.hippogames.shapejet) |
-| Windows | [Get it from Microsoft Store](https://apps.microsoft.com/detail/9PJD93QRZLB0) |
+| Windows | [Get it from Microsoft Store](https://apps.microsoft.com/detail/9PJ58X244X13) |
 
-ShapeJet was previously called ChillCAD. The new mobile listings become available after publication; the Windows listing may still show the previous name during the transition.
+ShapeJet was previously called ChillCAD and uses separate store listings. The new listings become available after publication. To bring your work across, export editable JSON projects from ChillCAD and import them into ShapeJet before uninstalling the old app.
 
 ## Documentation
 
